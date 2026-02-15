@@ -1,0 +1,1 @@
+SUCCESSFUL_REGISTRATION = "User SuccessFully Registered"
